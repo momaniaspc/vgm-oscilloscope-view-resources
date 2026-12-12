@@ -70,6 +70,7 @@ I suggest you grab both the 32-bit and 64-bit versions.
 | [Video Game Music Decoder](https://www.foobar2000.org/components/view/foo_input_vgel)* | Multisystem | Combination of the 2 under this. |
 | [Game Emu Player](https://www.foobar2000.org/components/view/foo_gep) | Multisystem | 32-bit only. A jack-of-all-trades. |
 | [foo_input_vgm](https://ux.getuploader.com/foobar2000/download/248) | Multisystem | Generally for Sega consoles. Pairs well with vgmrips. qvgmsplit is easier and faster to use. |
+
 You can check out more components [here](https://www.foobar2000.org/components/tag/game+music). Not all of them can split files, but having a regular player is useful too.
 
 
